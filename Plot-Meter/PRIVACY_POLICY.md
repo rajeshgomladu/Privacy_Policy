@@ -12,7 +12,7 @@ Key features of the app include:
 
 - Distance and area measurement
 - Polyline and polygon creation
-- Plot Division (बटवारा / Land Split)
+- Plot Division (Land Split)
 - Superimpose (image overlay for comparison and alignment)
 - Line Drawing using Distance and Angle
 - Custom Plot Color Adjustment
